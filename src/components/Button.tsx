@@ -7,6 +7,8 @@ interface ButtonProps{
     startIcon?: ReactElement;
     endIcon?: ReactElement;
     onClick: ()=>void;
+    fullWidth?: boolean;
+    loading?: boolean;
 }
 
 const variantStyle = {
@@ -14,7 +16,7 @@ const variantStyle = {
     "secondary": "bg-secondary-0 text-secondary-1"
 }
 
-const defaultStyle = "rounded-md flex items-center"
+const defaultStyle = "rounded-md flex items-center p-2"
 
 const sizeStyle ={
     "sm": "py-1 px-2",
@@ -24,12 +26,10 @@ const sizeStyle ={
 
 export default function Button(props: ButtonProps){
     return(
-        <button className={`${variantStyle[props.variant]} ${defaultStyle} ${sizeStyle[props.size]}`}>
-            {props.startIcon?<div className="pr-2">{props.startIcon}</div>:null}
+        <button disabled={props.loading} onClick={props.onClick} className={`${variantStyle[props.variant]} ${defaultStyle} ${sizeStyle[props.size]} ${props.loading?"opacity-45":"cursor-pointer"} ${props.fullWidth?"w-full flex justify-center items-center":""}`}>
+            {props.startIcon?<div className="p-1">{props.startIcon}</div>:null}
             {props.text}
             {props.endIcon}
             </button>
     );
 }
-
-<Button variant="primary" size="md" onClick={()=>{}} text={"some"}></Button>

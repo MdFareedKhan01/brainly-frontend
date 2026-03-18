@@ -1,15 +1,9 @@
-import Button from "./components/Button"
-import { PlusIcon } from "./icons/PlusIcon"
-import { ShareIcon } from "./icons/ShareIcon"
+import { Dashboard } from "./pages/Dashboard";
+import { Signup } from "./pages/Signup";
+import { Signin } from "./pages/Signin";
 
-function App() {
-  
-  return (
-    <>
-      <Button startIcon={<PlusIcon size="md"></PlusIcon>} variant="secondary" size="sm" onClick={()=>{}} text={"Share"}></Button>
-      <Button startIcon={<ShareIcon size="md"></ShareIcon>} variant="primary" size="sm" onClick={()=>{}} text={"Add content"}></Button>
-    </>
-  )
+export default function App(){
+  return <div>
+    <Signup></Signup>
+  </div>
 }
-
-export default App
