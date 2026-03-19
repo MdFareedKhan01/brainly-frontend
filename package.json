@@ -10,12 +10,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "axios": "^1.13.6",
+    "postcss": "^8",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.1",
     "tailwindcss": "^4",
-    "postcss": "^8",
-    "@tailwindcss/vite": "^4",
-    "@tailwindcss/postcss": "^4",
     "vite": "^8.0.0"
   },
   "devDependencies": {
@@ -32,7 +34,7 @@
     "typescript-eslint": "^8.56.1"
   },
   "overrides": {
-    "@tailwindcss/vite":{
+    "@tailwindcss/vite": {
       "vite": "^8.0.0"
     }
   }
